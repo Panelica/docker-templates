@@ -21,8 +21,14 @@ merged templates ship with the next panel release.
 Templates are welcome for any publicly available app, including your own project.
 Before a maintainer merges, the template must clear this bar:
 
-- **Open-source license** — the upstream repository carries a recognised license
-  file (MIT, Apache-2.0, GPL, AGPL, …). "Free to use" without a license is not enough.
+- **A published license, and one a user can actually obtain.** An OSI-recognised
+  license (MIT, Apache-2.0, GPL, AGPL, …) needs nothing further. Source-available
+  and commercial licenses are accepted too - the catalog already carries apps
+  under them - on two conditions: the license text is published, and it names a
+  way to get the rights it withholds (a price page, a purchase flow or a contact).
+  When the license is not open source, the template says so in its `description`,
+  in one sentence, so the operator reads it before the deploy button and not
+  after. "Free to use" with no license text at all is still not enough.
 - **Public, versioned image** — hosted on Docker Hub or one of the allowed
   registries, with release tags (`1.2.3`) and `default_tag` pinned to one of them.
   `latest` is not accepted: it moves, and a template is a promise about what

@@ -1,7 +1,7 @@
 {
   "slug": "cpalius",
   "name": "CPalius CMF",
-  "description": "Modular PHP 8.4 / Symfony content management framework: pages, blog, forum, media, menus, themes and a module store, with a built-in web installer and one-click updates",
+  "description": "Modular PHP 8.4 / Symfony content management framework: pages, blog, forum, media, menus, themes and a module store, with a built-in web installer and one-click updates. Source-available, not open source: production or commercial use needs a licence from the vendor (ali@comez.dev).",
   "logo_url": "https://raw.githubusercontent.com/CPalius/CPalius-Core/main/public/CPalius.png",
   "image": "ghcr.io/cpalius/cpalius",
   "default_tag": "2.2.73",
@@ -48,7 +48,7 @@
     }
   ],
   "min_memory_mb": 1024,
-  "post_install_notes": "Open the web UI to start the CPalius installer. On the database step enter host cpalius-db, port 3306, database cpalius, user cpalius and the generated DB password shown below. The bundled MySQL is private to this stack and not exposed to the network. Updates are installed from the admin panel; your files stay in the cpalius_html volume.",
+  "post_install_notes": "Open the web UI to start the CPalius installer. On the database step enter host cpalius-db, port 3306, database cpalius, user cpalius and the generated DB password shown below. The bundled MySQL is private to this stack and not exposed to the network. Updates are installed from the admin panel; your files stay in the cpalius_html volume. CPalius is licensed by its vendor: production or commercial use requires their written permission (ali@comez.dev).",
   "credential_patterns": [
     { "label": "Web URL", "value": "http://{{server_ip}}:8090" },
     { "label": "DB Host", "value": "{{env:CPALIUS_DB_HOST}}" },
@@ -58,5 +58,6 @@
   "documentation_url": "https://github.com/CPalius/Docker",
   "docker_hub_url": "https://github.com/CPalius/Docker/pkgs/container/cpalius",
   "website_url": "https://www.cpalius.com",
-  "contributed_by": "slaweally"
+  "contributed_by": "slaweally",
+  "tier": "community"
 }

@@ -106,5 +106,5 @@
   "docker_hub_url": "https://hub.docker.com/_/wordpress",
   "website_url": "https://wordpress.org",
   "tier": "official",
-  "image_digest": "sha256:9ad529b57c01fd71f161f331f638b83ef50ac7f095095d52bb222b7bc3b4d10b"
+  "image_digest": "sha256:98a3fba3639b89fe1ade0cf6d37e61bc8934de872cf26d9dc5286962b554e3d1"
 }
